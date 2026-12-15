@@ -7,7 +7,7 @@
         "/c",
         "npx",
         "-y",
-        "@upstash/context7-mcp"
+        "@upstash/context7-mcp@4.9.8"
       ],
       "env": {}
     },
@@ -18,27 +18,11 @@
         "/c",
         "npx",
         "-y",
-        "@modelcontextprotocol/server-sequential-thinking"
+        "@modelcontextprotocol/server-sequential-thinking@2.2.1"
       ],
       "disabled": false,
       "alwaysAllow": [],
       "description": "Sequential thinking for complex problem solving"
-    },
-    "github": {
-      "type": "stdio",
-      "command": "cmd",
-      "args": [
-        "/c",
-        "npx",
-        "-y",
-        "@modelcontextprotocol/server-github"
-      ],
-      "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
-      },
-      "disabled": false,
-      "alwaysAllow": [],
-      "description": "GitHub integration - uses existing GITHUB_TOKEN environment variable"
     }
   },
   "globalShortcut": "Ctrl+Shift+."
